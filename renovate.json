@@ -1,0 +1,43 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "extends": ["config:recommended"],
+  "baseBranchPatterns": [
+    "$default",
+    "feature/srtla-time-based-nak",
+    "port/openirl-1.5.7",
+    "port/openirl-1.5.7-full",
+    "haivision-1.5.7",
+    "/^release\\//",
+    "/^maintenance\\//",
+    "/^stable\\//",
+    "/^feature\\//"
+  ],
+  "minimumReleaseAge": null,
+  "prCreation": "immediate",
+  "prHourlyLimit": 0,
+  "lockFileMaintenance": {
+    "enabled": true
+  },
+  "dependencyDashboard": {
+    "enabled": false
+  },
+  "git-submodules": {
+    "enabled": true
+  },
+  "packageRules": [
+    {
+      "description": "Group non-major updates per manager: full coverage without a flood of single-update PRs, majors stay separate",
+      "matchManagers": [
+        "dockerfile",
+        "docker-compose",
+        "github-actions",
+        "git-submodules",
+        "pip_requirements",
+        "pip_setup",
+        "pep621"
+      ],
+      "matchUpdateTypes": ["minor", "patch", "digest", "pin"],
+      "groupName": "non-major dependency updates"
+    }
+  ]
+}

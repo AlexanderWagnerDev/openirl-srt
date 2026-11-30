@@ -1,0 +1,172 @@
+version: 2
+updates:
+  - package-ecosystem: docker
+    directory: /testing/srtla-e2e
+    target-branch: main
+    schedule:
+      interval: daily
+    open-pull-requests-limit: 10
+    groups:
+      docker-all:
+        patterns:
+          - "*"
+  - package-ecosystem: github-actions
+    directory: /
+    target-branch: main
+    schedule:
+      interval: daily
+    open-pull-requests-limit: 10
+    groups:
+      github-actions-all:
+        patterns:
+          - "*"
+  - package-ecosystem: gitsubmodule
+    directory: /
+    target-branch: main
+    schedule:
+      interval: daily
+    open-pull-requests-limit: 10
+    groups:
+      gitsubmodule-all:
+        patterns:
+          - "*"
+  - package-ecosystem: pip
+    directory: /scripts/release-notes
+    target-branch: main
+    schedule:
+      interval: daily
+    open-pull-requests-limit: 10
+    groups:
+      pip-all:
+        patterns:
+          - "*"
+  - package-ecosystem: docker
+    directory: /testing/srtla-e2e
+    target-branch: feature/srtla-time-based-nak
+    schedule:
+      interval: daily
+    open-pull-requests-limit: 10
+    groups:
+      docker-all:
+        patterns:
+          - "*"
+  - package-ecosystem: github-actions
+    directory: /
+    target-branch: feature/srtla-time-based-nak
+    schedule:
+      interval: daily
+    open-pull-requests-limit: 10
+    groups:
+      github-actions-all:
+        patterns:
+          - "*"
+  - package-ecosystem: pip
+    directory: /scripts/release-notes
+    target-branch: feature/srtla-time-based-nak
+    schedule:
+      interval: daily
+    open-pull-requests-limit: 10
+    groups:
+      pip-all:
+        patterns:
+          - "*"
+  - package-ecosystem: github-actions
+    directory: /
+    target-branch: port/openirl-1.5.7
+    schedule:
+      interval: daily
+    open-pull-requests-limit: 10
+    groups:
+      github-actions-all:
+        patterns:
+          - "*"
+  - package-ecosystem: gitsubmodule
+    directory: /
+    target-branch: port/openirl-1.5.7
+    schedule:
+      interval: daily
+    open-pull-requests-limit: 10
+    groups:
+      gitsubmodule-all:
+        patterns:
+          - "*"
+  - package-ecosystem: pip
+    directory: /scripts/release-notes
+    target-branch: port/openirl-1.5.7
+    schedule:
+      interval: daily
+    open-pull-requests-limit: 10
+    groups:
+      pip-all:
+        patterns:
+          - "*"
+  - package-ecosystem: docker
+    directory: /testing/srtla-e2e
+    target-branch: port/openirl-1.5.7-full
+    schedule:
+      interval: daily
+    open-pull-requests-limit: 10
+    groups:
+      docker-all:
+        patterns:
+          - "*"
+  - package-ecosystem: github-actions
+    directory: /
+    target-branch: port/openirl-1.5.7-full
+    schedule:
+      interval: daily
+    open-pull-requests-limit: 10
+    groups:
+      github-actions-all:
+        patterns:
+          - "*"
+  - package-ecosystem: gitsubmodule
+    directory: /
+    target-branch: port/openirl-1.5.7-full
+    schedule:
+      interval: daily
+    open-pull-requests-limit: 10
+    groups:
+      gitsubmodule-all:
+        patterns:
+          - "*"
+  - package-ecosystem: pip
+    directory: /scripts/release-notes
+    target-branch: port/openirl-1.5.7-full
+    schedule:
+      interval: daily
+    open-pull-requests-limit: 10
+    groups:
+      pip-all:
+        patterns:
+          - "*"
+  - package-ecosystem: github-actions
+    directory: /
+    target-branch: haivision-1.5.7
+    schedule:
+      interval: daily
+    open-pull-requests-limit: 10
+    groups:
+      github-actions-all:
+        patterns:
+          - "*"
+  - package-ecosystem: gitsubmodule
+    directory: /
+    target-branch: haivision-1.5.7
+    schedule:
+      interval: daily
+    open-pull-requests-limit: 10
+    groups:
+      gitsubmodule-all:
+        patterns:
+          - "*"
+  - package-ecosystem: pip
+    directory: /scripts/release-notes
+    target-branch: haivision-1.5.7
+    schedule:
+      interval: daily
+    open-pull-requests-limit: 10
+    groups:
+      pip-all:
+        patterns:
+          - "*"
